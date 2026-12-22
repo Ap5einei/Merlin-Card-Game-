@@ -3,7 +3,7 @@ Unity Project
 ‘Merlin's Demon War’ is a simple fun single player card battler.
 
 Scene:![Merlin's_Demon_War_Mock-Up](https://github.com/user-attachments/assets/db7afa12-847d-4af2-b51d-1d13f737478a)
-
+[![Architecture diagram of ap5einei/merlin-card-game-](https://gitdiagram.com/ap5einei/merlin-card-game-/diagram.png)](https://gitdiagram.com/ap5einei/merlin-card-game-?utm_source=readme&utm_medium=picture)
 
 Merlin faces Mordred and her army of darkness in a battle to the death.
 
